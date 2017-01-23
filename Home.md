@@ -1,3 +1,5 @@
 * [[Installation|installation]]
 * [[Usage|usage]]
 * [[Config File|config]]
+* [[Changelog|changelog]]
+* [[Upgrade|upgrade]]
