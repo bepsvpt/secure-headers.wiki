@@ -1,8 +1,9 @@
 ## dev
 
-- Support disable specific header [9d995f7](https://github.com/BePsvPT/secure-headers/commit/9d995f76f7e301f921546f6446db113f50883082)
-
 ## 3.x
+
+- 3.0.2 (2017-01-23)
+  - Support disable specific header [9d995f7](https://github.com/BePsvPT/secure-headers/commit/9d995f76f7e301f921546f6446db113f50883082)
 
 - 3.0.1 (2017-01-19)
   - Remove incorrect dependents [64e0f93](https://github.com/BePsvPT/secure-headers/commit/64e0f939af8f85972038ede5051565cb1bcf4d11)
