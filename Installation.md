@@ -1,4 +1,7 @@
-# Non Laravel Project
+* [non-laravel-project](#non-laravel-project)
+* [laravel-project](#laravel-project)
+
+## Non Laravel Project
 
 Install using composer
 
@@ -16,7 +19,7 @@ Set up config file
 
 Done!
 
-# Laravel Project
+## Laravel Project
 
 Install using composer
 
