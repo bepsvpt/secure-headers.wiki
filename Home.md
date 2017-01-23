@@ -1,1 +1,3 @@
-Welcome to the secure-headers wiki!
+* [[Installation|installation]]
+* [[Usage|usage]]
+* [[Config File|config]]
