@@ -2,6 +2,9 @@
 
 ## 3.x
 
+- 3.0.3 (2017-01-29)
+  - Support laravel 5.4 [a98840e](https://github.com/BePsvPT/secure-headers/commit/a98840e95bb476a8e104c249514ef1d7f97397ed)
+
 - 3.0.2 (2017-01-23)
   - Support disable specific header [9d995f7](https://github.com/BePsvPT/secure-headers/commit/9d995f76f7e301f921546f6446db113f50883082)
 
