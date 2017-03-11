@@ -4,8 +4,8 @@
 
 ## Policy
 
-* Each header has a reference link in config file, you should read it if you do not know about the header.
-* If you want to disable a header and it's value is string, just set to `null` or empty string.
+* Each header has a reference link in config file, you should read it if you do not know the header.
+* If you want to disable a string type header, just set to `null` or empty string.
 
 ## Public Key Pinning
 
