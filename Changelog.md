@@ -2,6 +2,9 @@
 
 ## 3.x
 
+- 3.0.5 (2017-04-09)
+  - Fix call to undefined method when download file ([#5](https://github.com/BePsvPT/secure-headers/issues/5)) ([5b7ccd3](https://github.com/BePsvPT/secure-headers/commit/5b7ccd395ce3e2feefbb51af1bd1d46532992f0c))
+
 - 3.0.4 (2017-02-21)
   - Fix laravel 5.1 compatibility ([#3](https://github.com/BePsvPT/secure-headers/pull/3))
 
