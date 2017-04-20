@@ -2,6 +2,9 @@
 
 ## 3.x
 
+- 3.0.6 (2017-04-20)
+  - Use set method instead of excluding class when adds headers ([#7](https://github.com/BePsvPT/secure-headers/issues/7)) ([#8](https://github.com/BePsvPT/secure-headers/issues/8)) ([1455748](https://github.com/BePsvPT/secure-headers/commit/1455748c95ed839386465d72942a7014e7b3dd6b))
+
 - 3.0.5 (2017-04-09)
   - Fix call to undefined method when download file ([#5](https://github.com/BePsvPT/secure-headers/issues/5)) ([5b7ccd3](https://github.com/BePsvPT/secure-headers/commit/5b7ccd395ce3e2feefbb51af1bd1d46532992f0c))
 
