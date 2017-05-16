@@ -2,6 +2,9 @@
 
 ## 3.x
 
+- 3.0.7 (2017-05-16)
+  - Change referrer-policy header default value ([8367d29](https://github.com/BePsvPT/secure-headers/commit/8367d29962816b737f0f21519a3603abc848d589))
+
 - 3.0.6 (2017-04-20)
   - Use set method instead of excluding class when adds headers ([#7](https://github.com/BePsvPT/secure-headers/issues/7)) ([#8](https://github.com/BePsvPT/secure-headers/issues/8)) ([1455748](https://github.com/BePsvPT/secure-headers/commit/1455748c95ed839386465d72942a7014e7b3dd6b))
 
