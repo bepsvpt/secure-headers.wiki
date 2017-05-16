@@ -1,6 +1,7 @@
 * [Policy](#policy)
 * [Public Key Pinning](#public-key-pinning)
 * [Content Security Policy](#content-security-policy)
+* [Additional Resources](#additional-resources)
 
 ## Policy
 
@@ -15,3 +16,7 @@
 
 * We use [paragonie/csp-builder](https://github.com/paragonie/csp-builder) to help us support csp header.
 * If you want to disable csp header, set `custom-csp` to empty string.
+
+## Additional Resources
+
+* [Everything you need to know about HTTP security headers](https://blog.appcanary.com/2017/http-security-headers.html)
