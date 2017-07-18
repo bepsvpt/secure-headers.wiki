@@ -2,6 +2,9 @@
 
 ## 3.x
 
+- 3.1.0 (2017-07-18)
+  - Support Lumen framework ([ddc61b1](https://github.com/BePsvPT/secure-headers/commit/ddc61b13ed6ddaf4b6f83fc814936fb24741adbe))
+
 - 3.0.7 (2017-05-16)
   - Change referrer-policy header default value ([8367d29](https://github.com/BePsvPT/secure-headers/commit/8367d29962816b737f0f21519a3603abc848d589))
 
