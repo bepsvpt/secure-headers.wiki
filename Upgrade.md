@@ -1,3 +1,8 @@
+## 3.x.x to 4.0.0
+
+- If you are a Lumen user, change `$app->register(Bepsvpt\SecureHeaders\LumenServiceProvider::class);` to `$app->register(Bepsvpt\SecureHeaders\SecureHeadersServiceProvider::class);` in `bootstrap/app.php`
+- Because of dependency changing, please check your Content-Security-Policy(CSP) header is correct after upgrade. 
+
 ## 2.2.0 to 3.0.0
 
 - Rename `config/security-header.php` to `config/secure-headers.php`
