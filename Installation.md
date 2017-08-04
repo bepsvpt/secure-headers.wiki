@@ -61,7 +61,7 @@ composer require bepsvpt/secure-headers
 Add service provider in `bootstrap/app.php`
 
 ```php
-$app->register(Bepsvpt\SecureHeaders\LumenServiceProvider::class);
+$app->register(Bepsvpt\SecureHeaders\SecureHeadersServiceProvider::class);
 ```
 
 Copy config file to project directory
