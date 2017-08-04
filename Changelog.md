@@ -2,8 +2,9 @@
 
 ## 4.x
 
-- dev
+- 4.0.0 (2017-08-04)
   - Transform [paragonie/csp-builder](https://github.com/paragonie/csp-builder) dependency to [bepsvpt/csp-builder](https://github.com/BePsvPT/csp-builder) ([4ce4f14](https://github.com/BePsvPT/secure-headers/commit/4ce4f14e938f47bf480f823914dfea3737bdae0c))
+  - Transform [paragonie/hpkp-builder](https://github.com/paragonie/hpkp-builder) dependency to [bepsvpt/hpkp-builder](https://github.com/BePsvPT/hpkp-builder) ([4b69514](https://github.com/BePsvPT/secure-headers/commit/4b69514071ac90951a72daf5aca9c290837244ac))
 
 ## 3.x
 
